@@ -1,0 +1,23 @@
+# =============================================================================
+# Sales Performance Intelligence Dashboard
+# File: requirements.txt
+# Description: Python dependencies.
+#              PySpark and Delta are pre-installed in Databricks Runtime.
+#              Include here for local development and CI testing.
+# =============================================================================
+
+# ── Data generation (no Spark dependency) ────────────────────────────────────
+# Standard library only — no pip installs required for generate_synthetic_data.py
+
+# ── PySpark ETL (local development) ──────────────────────────────────────────
+pyspark>=3.4.0
+delta-spark>=2.4.0
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# ── Optional: Notebook / exploration ─────────────────────────────────────────
+jupyter>=1.0.0
+pandas>=2.0.0
+matplotlib>=3.7.0

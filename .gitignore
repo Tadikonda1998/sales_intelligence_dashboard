@@ -1,0 +1,59 @@
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# ─── Data files (keep raw CSVs, ignore processed outputs) ────────────────────
+data/processed/
+data/archive/
+*.parquet
+*.delta
+*.snappy.parquet
+
+# ─── Spark / Databricks ───────────────────────────────────────────────────────
+derby.log
+metastore_db/
+spark-warehouse/
+.spark-events/
+*.log
+
+# ─── Power BI ─────────────────────────────────────────────────────────────────
+# Uncomment if you DO want to commit the .pbix file
+# *.pbix
+*.pbix.bak
+.pbi/
+
+# ─── SQL Server ───────────────────────────────────────────────────────────────
+*.bak
+*.mdf
+*.ldf
+
+# ─── IDE / OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ─── Test / Coverage ──────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# ─── Secrets / Config (NEVER commit) ─────────────────────────────────────────
+.env.local
+secrets.yaml
+credentials.json
+*.key
+connection_strings.txt
